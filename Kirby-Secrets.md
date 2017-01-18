@@ -1,5 +1,3 @@
-# Kirby Secrets
-
 *Unofficial secrets for Kirby CMS*
 
 ### [Add a secret](https://github.com/jenstornell/kirby-secrets/issues/new)

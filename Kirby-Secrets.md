@@ -1,13 +1,8 @@
 *Unofficial secrets for Kirby CMS*
 
-### [Add a secret](https://github.com/jenstornell/kirby-secrets/issues/new)
+### [Add a secret](https://github.com/jenstornell/kirby-secrets/wiki/_new)
 
-## Table of contents
-
-1. [Blueprints](blueprints.md)
-1. [Plugins](plugins.md)
-1. [Routes](routes.md)
-1. [Toolkit](toolkit.md)
+Look in the sidebar to find the table of contents.
 
 ### Disclaimer
 

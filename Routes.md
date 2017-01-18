@@ -1,5 +1,3 @@
-*Unofficial secrets for Kirby CMS*
-
 ## Match all
 
 ```php

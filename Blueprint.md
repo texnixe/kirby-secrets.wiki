@@ -1,5 +1,3 @@
-# Blueprints
-
 *Unofficial secrets for Kirby CMS*
 
 ## Get all blueprints

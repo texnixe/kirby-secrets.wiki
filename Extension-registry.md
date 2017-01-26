@@ -2,7 +2,7 @@ In Kirby it's possible to register snippets, templates, controllers, blueprints 
 
 https://getkirby.com/docs/developer-guide/plugins/registry
 
-## Do it yourself
+## Custom registry set
 
 Maybe a registry is missing or you need a custom one for your plugin. Let's have a look at how it's done.
 

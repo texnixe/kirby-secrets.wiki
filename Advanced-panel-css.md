@@ -4,9 +4,9 @@ https://getkirby.com/docs/developer-guide/panel/css
 
 ## Advanced usage of panel css
 
-It's possible use the registry to register the option. It's also possible to use multiple css files. Just add them as array instead of a string.
+Instead of using `c::set` it's also possible to use the registry to add the option. It's also possible to use multiple css files. To do that just add them as array instead of a string.
 
-It can be good when having for example a custom css file and also need to add a css file from a plugin.
+Adding multiple css files can be good when having a custom css file and also a css file from a plugin.
 
 ```php
 kirby()->set('option', 'panel.stylesheet', array(

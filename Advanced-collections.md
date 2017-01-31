@@ -13,13 +13,13 @@ if(is_a($collection, 'Collection')) {
 ### As a function
 
 ```php
-function isCollection() {
+function isCollection($collection) {
   if(is_a($collection, 'Collection')) {
     return true;
   }
 }
 
-if(isCollection()) {
+if(isCollection($collection)) {
   echo 'Collection';
 }
 ```

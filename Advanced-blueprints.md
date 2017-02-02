@@ -6,3 +6,5 @@ Especially for plugins it can sometimes be useful to be able to get all the blue
 $blueprints = kirby()->get('blueprint');
 print_r($blueprints);
 ```
+
+**Source:** https://forum.getkirby.com/t/get-the-blueprint-in-the-a-panel-field-from-another-page/4877/5

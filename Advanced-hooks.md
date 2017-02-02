@@ -1,8 +1,4 @@
-In Kirby it's possible to use Panel hooks, for example when saving or updating a page:
-
-https://getkirby.com/docs/developer-guide/plugins/registry
-
-## Custom hooks
+## Create your own custom hooks
 
 Maybe a hook is missing or you need a custom one for your plugin. Let's have a look at how it's done.
 
@@ -20,3 +16,5 @@ kirby()->hook('my_hook', function($arg1, $arg2) {
 ```php
 kirby()->trigger('my_hook', array('Argument 1', array('item' => 'Argument2')));
 ```
+
+**Read more about hooks:** https://getkirby.com/docs/developer-guide/plugins/registry

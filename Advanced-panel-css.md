@@ -1,7 +1,3 @@
-In Kirby it's possible to add a Panel css file, for customizing the panel or the login form:
-
-https://getkirby.com/docs/developer-guide/panel/css
-
 ## Multiple panel css
 
 Instead of using `c::set` it's also possible to use the registry to add the option. It's also possible to use multiple css files. To do that just add them as array instead of a string.
@@ -14,3 +10,5 @@ kirby()->set('option', 'panel.stylesheet', array(
   'assets/css/panel.css'
 ));
 ```
+
+**Read more about panel css:** https://getkirby.com/docs/developer-guide/panel/css

@@ -1,8 +1,4 @@
-In Kirby it's possible to register snippets, templates, controllers, blueprints etc:
-
-https://getkirby.com/docs/developer-guide/plugins/registry
-
-## Custom registry set
+## Create your own custom registry set
 
 Maybe a registry is missing or you need a custom one for your plugin. Let's have a look at how it's done.
 
@@ -34,3 +30,5 @@ echo $kirby->get('type', 'name');
 ```
 
 Change `type` to the name of your registry type name, but make sure everything is lowercase. Also change `name` to the name of your registry entry.
+
+**Read more about the extension registry:** https://getkirby.com/docs/developer-guide/plugins/registry

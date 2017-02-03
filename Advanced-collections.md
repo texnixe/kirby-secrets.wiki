@@ -49,3 +49,5 @@ $collection ->add($items);
 $collection ->add($remainder);
 print_r($collection);
 ```
+
+**Source:** https://forum.getkirby.com/t/filter-interval-of-pages/5893

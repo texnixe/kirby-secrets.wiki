@@ -8,3 +8,21 @@ print_r($blueprints);
 ```
 
 **Source:** https://forum.getkirby.com/t/get-the-blueprint-in-the-a-panel-field-from-another-page/4877/5
+
+## Field readonly
+
+In your blueprint this is possible:
+
+```text
+readonly: true
+```
+
+More complete:
+
+```text
+fields:
+  text:
+    label: Text
+    type:  textarea
+    readonly: true
+```

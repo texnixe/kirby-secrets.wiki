@@ -1,10 +1,8 @@
 ## Kirby Courses
 
-### Videos
+Instead of listing all the upcoming videos here is the channel:
 
-- [10 Tips & Hidden Features](https://www.youtube.com/watch?v=YjbbcKWOLs8&t=3s)
-
-**Channel:** https://www.youtube.com/channel/UCcsI8ZSvGDwIaSyLS0fGegg
+https://www.youtube.com/channel/UCcsI8ZSvGDwIaSyLS0fGegg
 
 ## Patterns
 

@@ -2,7 +2,8 @@
 
 Undocumentated secrets of Kirby.
 
-- [Blueprints](advanced-blueprints.md)
-  - test 
+- [Blueprints](blueprints)
+  - [Get blueprints](blueprints-all-registered)
+  - [Field readonly](field-readonly)
 
 ## Solutions

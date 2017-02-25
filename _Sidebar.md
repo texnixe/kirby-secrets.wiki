@@ -1,5 +1,3 @@
-Undocumentated secrets of Kirby.
-
 **Blueprints**
 
 - [Get all blueprints](get-blueprints)
@@ -18,6 +16,8 @@ Undocumentated secrets of Kirby.
 
 **Panel**
 
+- [Login automatically](panel-login-automatically)
+- [Panel CSS](panel-css)
 - [Panel root uri](panel-root-uri)
 - [Panel root url](panel-root-url)
 

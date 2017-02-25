@@ -2,8 +2,16 @@
 
 Undocumentated secrets of Kirby.
 
-- [Blueprints](blueprints)
-  - [Get blueprints](blueprints-all-registered)
-  - [Field readonly](field-readonly)
+### Blueprints
+- [Get all blueprints](get-blueprints)
+- [Readonly: true](field-readonly)
+
+### Collections
+
+- [Is collection](is-collection)
 
 ## Solutions
+
+### Collections
+
+- [Collection rotator](collection-rotator)

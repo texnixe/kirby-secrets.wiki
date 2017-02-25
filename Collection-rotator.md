@@ -1,17 +1,3 @@
-## If is collection
-
-Here is how to check if an object is a collection.
-
-### If statement
-
-```php
-if(is_a($collection, 'Collection')) {
-  return true;
-}
-```
-
-**Source:** https://forum.getkirby.com/t/check-if-the-object-is-a-page-or-collection/6464
-
 ## Get next collection of pages
 
 What we want here is a interval of pages and if it reaches the end of the collection, start over until the limit is reached.

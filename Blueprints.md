@@ -1,3 +1,0 @@
-- [Blueprints](blueprints)
-  - [Get blueprints](blueprints-all-registered)
-  - [Field readonly](field-readonly)

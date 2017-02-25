@@ -1,5 +1,3 @@
-## Field readonly
-
 In your blueprint this is possible:
 
 ```text

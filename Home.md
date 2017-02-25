@@ -1,5 +1,3 @@
-# Kirby Secrets
-
 Unofficial documentation for Kirby CMS
 
 **[Add a secret](https://github.com/jenstornell/kirby-secrets/wiki/_new)**

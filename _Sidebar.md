@@ -1,9 +1,4 @@
-**Blueprints**
-
-- [Blueprint with special characters](Blueprint-with-special-characters)
-- [Get all blueprints](get-blueprints)
-- [Readonly: true](readonly-true)
-- [Pattern with not condition](Blueprint-pattern-with-not)
+## Kirby
 
 **Collections**
 
@@ -21,15 +16,6 @@
 - [Get root parent](Get-root-parent)
 - [Has parents](Page-has-parents)
 - [Multilevel find page](Multilevel-find-page)
-
-**Panel**
-
-- [Login automatically](panel-login-automatically)
-- [Panel CSS](panel-css)
-- [Panel root uri](panel-root-uri)
-- [Panel root url](panel-root-url)
-- [Style panel login form](Style-panel-login-form)
-- [Style panel search](Style-panel-search)
 
 **Plugins**
 
@@ -54,4 +40,31 @@
 - [Image manipulation](image-manipulation)
 - [`str::replace()` alternative](str-replace)
 - [Using global data](global-data)
+- [Use Kirby from the outside](Use-kirby-from-the-outside)
 - [Videos](videos)
+
+## Panel
+
+**Blueprints**
+
+- [Blueprint - Special characters](Blueprint-with-special-characters)
+- [Get all blueprints](get-blueprints)
+- [Readonly: true](readonly-true)
+- [Pattern with not condition](Blueprint-pattern-with-not)
+
+**CSS**
+
+- [Panel CSS](panel-css)
+- [Style panel login form](Style-panel-login-form)
+- [Style panel search](Style-panel-search)
+
+**Panel**
+
+- [Login automatically](panel-login-automatically)
+- [Panel root uri](panel-root-uri)
+- [Panel root url](panel-root-url)
+
+**Fields**
+
+- [Use taken field keys](Use-already-taken-panel-field-keys)
+- [Fields object from another field](Get-fields-object-from-another-field)

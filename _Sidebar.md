@@ -1,7 +1,9 @@
 **Blueprints**
 
+- [Blueprint with special characters](Blueprint-with-special-characters)
 - [Get all blueprints](get-blueprints)
 - [Readonly: true](readonly-true)
+- [Pattern with not condition](Blueprint-pattern-with-not)
 
 **Collections**
 
@@ -14,12 +16,20 @@
 - [Custom hooks](hooks)
 - [Custom registry set](extension-registry)
 
+**Page**
+
+- [Get root parent](Get-root-parent)
+- [Has parents](Page-has-parents)
+- [Multilevel find page](Multilevel-find-page)
+
 **Panel**
 
 - [Login automatically](panel-login-automatically)
 - [Panel CSS](panel-css)
 - [Panel root uri](panel-root-uri)
 - [Panel root url](panel-root-url)
+- [Style panel login form](Style-panel-login-form)
+- [Style panel search](Style-panel-search)
 
 **Plugins**
 
@@ -34,6 +44,10 @@
 - [kirby()->routes()](kirby-routes)
 - [Match all](route-match-all)
 - [Route to error page](Route-error-page)
+
+**Snippets**
+
+- [Get all arguments](Get-all-snippet-arguments)
 
 **Misc**
 

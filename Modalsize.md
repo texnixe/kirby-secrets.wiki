@@ -24,3 +24,7 @@ modalsize: small
 ```text
 modalsize: large
 ```
+
+**Source**
+
+[Kirby Courses - 10 Tips & Hidden Features](https://www.youtube.com/watch?v=YjbbcKWOLs8)

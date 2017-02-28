@@ -5,11 +5,19 @@
 - [Collection rotator](:collection-rotator)
 - [Is collection](:is-collection)
 
+**Cache**
+
+- [Partial cache](Partial-cache)
+
 **Custom set**
 
 - [Custom folder setup](:custom-folder-setup)
 - [Custom hooks](:hooks)
 - [Custom registry set](:extension-registry)
+
+**Images**
+
+- [Image manipulation](:image-manipulation)
 
 **Page**
 
@@ -31,13 +39,13 @@
 - [Match all](:route-match-all)
 - [Route to error page](:Route-error-page)
 
-**Snippets**ssssw
+**Snippets**
 
 - [Get all arguments](:Get-all-snippet-arguments)
+- [Snippet preview](:Snippet-preview)
 
 **Misc**
 
-- [Image manipulation](:image-manipulation)
 - [`str::replace()` alternative](:str-replace)
 - [Using global data](:global-data)
 - [Use Kirby from the outside](:Use-kirby-from-the-outside)
@@ -58,13 +66,16 @@
 - [Style panel login form](:Style-panel-login-form)
 - [Style panel search](:Style-panel-search)
 
+**Fields**
+
+- [Use taken field keys](:Use-already-taken-panel-field-keys)
+- [Field inheritance](:Field-inheritance)
+- [Field routes](:Field-routes)
+- [Fields object from another field](:Get-fields-object-from-another-field)
+
 **Panel**
 
 - [Login automatically](:panel-login-automatically)
 - [Panel root uri](:panel-root-uri)
 - [Panel root url](:panel-root-url)
-
-**Fields**
-
-- [Use taken field keys](:Use-already-taken-panel-field-keys)
-- [Fields object from another field](:Get-fields-object-from-another-field)
+- [Panel message](:Panel-messages)

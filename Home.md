@@ -8,6 +8,8 @@ Kirby CMS has a great documentation, but the inofficial hidden features are not 
 - Alternative ways to use the functions
 - Solutions which requires around 10-20 lines of code.
 
+**The secrets are in the sidebar &rarr;**
+
 ## Add a secret
 
 This is a wiki. Anyone can add a new secret.

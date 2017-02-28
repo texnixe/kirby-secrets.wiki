@@ -59,7 +59,6 @@
 - [Blueprint - Special characters](:Blueprint-with-special-characters)
 - [Field defintion subfolders](:Field-defintion-subfolders)
 - [Get all blueprints](:get-blueprints)
-- [Modalsize](:Modalsize)
 - [Pattern with not condition](:Blueprint-pattern-with-not)
 
 **CSS**

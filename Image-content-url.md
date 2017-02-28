@@ -17,3 +17,7 @@ This url will not work as `200` but as a `302`, temporary redirect.
 **Note**
 
 I'm personally not too fond of "magic" redirects that I did not ask for, but in this case I understand why it can be useful.
+
+**Source**
+
+[Kirby Courses - 10 Tips & Hidden Features](https://www.youtube.com/watch?v=YjbbcKWOLs8)

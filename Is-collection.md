@@ -4,7 +4,7 @@ Here is how to check if an object is a collection.
 
 ```php
 if(is_a($collection, 'Collection')) {
-  return true;
+  echo 'This is a collection';
 }
 ```
 

@@ -18,6 +18,7 @@
 **Images**
 
 - [Image manipulation](:image-manipulation)
+- [Image content url](:Image-content-url)
 
 **Page**
 
@@ -56,8 +57,9 @@
 **Blueprints**
 
 - [Blueprint - Special characters](:Blueprint-with-special-characters)
+- [Field defintion subfolders](:Field-defintion-subfolders)
 - [Get all blueprints](:get-blueprints)
-- [Readonly: true](:readonly-true)
+- [Modalsize](:Modalsize)
 - [Pattern with not condition](:Blueprint-pattern-with-not)
 
 **CSS**

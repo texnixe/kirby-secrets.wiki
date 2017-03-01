@@ -25,15 +25,15 @@ project-c
 **Page method**
 
 ```php
-page::$methods['collectionRotator'] = function($page, $args) {
-  $collection = $page->siblings()->sortBy('sort', 'asc');
-
-  $offset  = $collection->indexOf($page)+1;
-  $items = $collection->offset($offset)->limit($args['limit']);
-  $remainder = $collection->limit($args['limit']-$items->count());
+page::$methods['collectionRotator'] = function($page, $limit) {
+  $pages = $page->siblings();
+  $offset  = $pages->indexOf($page)+1;
+  $items = $pages->slice($offset, $limit);
+  $remainder = $pages->limit($limit-$items->count());
 
   $collection = new Pages();
-  $collection->add($items)->add($remainder);
+  $collection->add($items);
+  $collection->add($remainder);
   return $collection;
 };
 ```
@@ -41,7 +41,7 @@ page::$methods['collectionRotator'] = function($page, $args) {
 **Usage**
 
 ```
-foreach($page->collectionRotator(['limit' => 4]) as $child) {
+foreach($page->collectionRotator(4) as $child) {
   echo $child->title();
 }
 ```

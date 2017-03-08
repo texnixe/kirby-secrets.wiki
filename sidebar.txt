@@ -38,6 +38,7 @@
 - [Breaking a route](:breaking-a-route)
 - [kirby()->routes()](:kirby-routes)
 - [Match all](:route-match-all)
+- [Panel routes](:Panel-routes)
 - [Route to error page](:Route-error-page)
 
 **Snippets**
@@ -80,3 +81,4 @@
 - [Panel root uri](:panel-root-uri)
 - [Panel root url](:panel-root-url)
 - [Panel message](:Panel-messages)
+- [Panel routes](:Panel-routes)

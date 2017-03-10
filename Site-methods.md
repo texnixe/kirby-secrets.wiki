@@ -3,7 +3,7 @@ Site methods can be seen as global methods, attached to the `$site` object.
 **Place this code in a plugin:**
 
 ```php
-Site::$methods['test'] = function($site, $arg1 = '', $arg2 = '') {
+site::$methods['test'] = function($site, $arg1 = '', $arg2 = '') {
   return $site->homePage() . ' ' . $arg1 . ' ' . $arg2;
 };
 ```

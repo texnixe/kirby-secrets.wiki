@@ -83,6 +83,7 @@
 
 **Panel**
 
+- [Fingerprint](:Fingerprint)
 - [Login automatically](:panel-login-automatically)
 - [Panel root uri](:panel-root-uri)
 - [Panel root url](:panel-root-url)

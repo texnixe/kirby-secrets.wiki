@@ -1,7 +1,7 @@
 This code will to two things:
 
-- Redirect from http to https.
-- Redirect from www to non www.
+- Redirect from http to https
+- Redirect from www to non www
 
 Place it directly after `RewriteEngine on`.
 

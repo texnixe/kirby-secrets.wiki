@@ -10,7 +10,7 @@ Write a short description of what the plugin is about.
 
 
 <details>
-    <summary>**Installation instructions**</summery>
+    <summary>**Installation instructions**</summery><p>
 
 ## Installation
 
@@ -44,8 +44,7 @@ If you know your way around Git, you can download this plugin as a submodule:
 $ cd path/to/kirby
 $ git submodule add https://github.com/username/plugin-name site/plugins/plugin-name
 ```
-
-</details>
+<p></details>
 
 ## Setup
 

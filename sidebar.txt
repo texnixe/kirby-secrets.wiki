@@ -61,6 +61,7 @@
 - [`str::replace()` alternative](:str-replace)
 - [Using global data](:global-data)
 - [Use Kirby from the outside](:Use-kirby-from-the-outside)
+- [Site methods](:Site-methods)
 - [Videos](:videos)
 
 ## Panel

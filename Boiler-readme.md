@@ -8,10 +8,6 @@ Write a short description of what the plugin is about.
 
 ![Screenshot](https://placehold.it/888x150?text=Screenshot)
 
-
-<details>
-    <summary>**Installation instructions**</summery><p>
-
 ## Installation
 
 Use one of the alternatives below.
@@ -44,7 +40,6 @@ If you know your way around Git, you can download this plugin as a submodule:
 $ cd path/to/kirby
 $ git submodule add https://github.com/username/plugin-name site/plugins/plugin-name
 ```
-<p></details>
 
 ## Setup
 

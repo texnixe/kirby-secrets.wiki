@@ -1,6 +1,6 @@
 ## Kirby
 
-**Collections**
+**Collection**
 
 - [Collection rotator](:collection-rotator)
 - [Is collection](:is-collection)
@@ -21,7 +21,7 @@
 - [Gzip compression](:Htaccess-gzip-compression)
 - [Redirect to https non www](:Htaccess-redirect-to-https-non-www)
 
-**Images**
+**Image**
 
 - [Image manipulation](:image-manipulation)
 - [Image content url](:Image-content-url)
@@ -32,14 +32,18 @@
 - [Has parents](:Page-has-parents)
 - [Multilevel find page](:Multilevel-find-page)
 
-**Plugins**
+**Plugin**
 
 - [Force load plugin](:force-load-plugin)
 - [Get loaded plugins](:get-loaded-plugins)
 - [Load plugin last](:load-plugin-last)
 - [Plugin has loaded](:plugin-has-loaded)
 
-**Routes**
+**Plugin creation**
+
+- [Boiler readme](:Boiler-readme)
+
+**Route**
 
 - [Breaking a route](:breaking-a-route)
 - [kirby()->routes()](:kirby-routes)
@@ -47,7 +51,7 @@
 - [Panel routes](:Panel-routes)
 - [Route to error page](:Route-error-page)
 
-**Snippets**
+**Snippet**
 
 - [Get all arguments](:Get-all-snippet-arguments)
 - [Snippet preview](:Snippet-preview)

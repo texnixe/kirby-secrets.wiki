@@ -33,3 +33,7 @@ class BoilertextFieldController extends Kirby\Panel\Controllers\Field {
 	}
 }
 ```
+
+**Source**
+
+https://github.com/molocLab/kirby-calendar-board/blob/master/fields/calendarboard/controller.php

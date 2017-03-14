@@ -83,6 +83,7 @@
 
 - [Use taken field keys](:Use-already-taken-panel-field-keys)
 - [Field inheritance](:Field-inheritance)
+- [Field controllers](:Field-controllers)
 - [Field routes](:Field-routes)
 - [Fields object from another field](:Get-fields-object-from-another-field)
 

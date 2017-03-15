@@ -41,7 +41,8 @@
 
 **Plugin creation**
 
-- [Boiler readme](:Boiler-readme)
+- [Boiler readme - Preview](:Boiler-readme)
+- [Boiler readme - Download](:Boiler-readme.md)
 
 **Route**
 

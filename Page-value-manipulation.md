@@ -39,7 +39,7 @@ My overwritten address!
 
 ### What the code does
 
-First I create my own class that I call `Text` which extends the `Page` class.
+First I create my own class that I call `Test` which extends the `Page` class.
 
 In my case I have set up an array with key/value pair, where I want to use the values instead of the original page values.
 

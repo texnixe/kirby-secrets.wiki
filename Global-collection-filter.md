@@ -1,4 +1,4 @@
-Sorry to disapoint, there is no feature called "Global collection filter". However, it's possible to get really close to creating one.
+Sorry to disappoint, there is no feature called "Global collection filter". However, it's possible to get really close to creating one.
 
 ### Global filter
 

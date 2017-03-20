@@ -4,6 +4,7 @@
 
 - [Collection rotator](https://github.com/jenstornell/kirby-secrets/wiki/collection-rotator)
 - [Is collection](https://github.com/jenstornell/kirby-secrets/wiki/is-collection)
+- [Global collection filter](https://github.com/jenstornell/kirby-secrets/wiki/Global-collection-filter)
 
 **Cache**
 

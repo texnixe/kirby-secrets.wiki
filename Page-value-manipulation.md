@@ -15,10 +15,13 @@ class Test extends Page {
 	}
 
 	function __call($key, $arguments = NULL){
-		if(array_key_exists($key, $this->array)) {
-			return $this->array[$key];
+		$call = parent::__call($key, $arguments = NULL);
+		if(is_object($call) && get_class($call) == 'Field') {
+			if(is_array($this->array) && array_key_exists($key, $this->array)) {
+				$call->value = $this->array[$key];
+			}
 		}
-		return parent::{$key}();
+		return $call;
 	}
 }
 	
@@ -43,7 +46,7 @@ First I create my own class that I call `Test` which extends the `Page` class.
 
 In my case I have set up an array with key/value pair, where I want to use the values instead of the original page values.
 
-In `__call` I check if the key exists in the array. If it does it will use my new value, else it will just go with the old one.
+In `__call` I check if the key exists in the array. If it does, it will use my new value, else it will just go with the old one.
 
 For some reason I also needed to add the `title` function which should normally be taken care of by the `__call`, but in this case I needed to force it to do a call as well.
 

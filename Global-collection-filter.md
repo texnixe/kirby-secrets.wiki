@@ -13,9 +13,9 @@ page::$methods['realChildren'] = function($page) {
 In your template call it like this:
 
 ```php
-<?php foreach($page->realChildren() as $child) : ?>
-  <?php echo $child->title(); ?>
-<?php endforeach; ?>
+foreach($page->realChildren() as $child) {
+  echo $child->title();
+}
 ```
 
 ### Pitfalls

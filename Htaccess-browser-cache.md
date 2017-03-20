@@ -11,6 +11,7 @@ Place this code at the bottom of your htaccess file.
 	ExpiresByType image/gif "access plus 1 month"
 	ExpiresByType image/png "access plus 1 month"
 	ExpiresByType image/jpeg "access plus 1 month"
+	ExpiresByType image/svg+xml "access plus 1 month"
 	ExpiresByType application/javascript "access plus 1 week"
 	ExpiresByType application/x-icon "access plus 1 year"
 </IfModule>

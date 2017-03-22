@@ -65,6 +65,8 @@ If you are having a page method or a pages method, make sure to think of a name 
 
 I would also recommend to by a config option, set a custom name and a disable config option. If it's disabled, the site admin can choose to have the page method or not.
 
+https://forum.getkirby.com/t/page-field-key-in-collision-with-page-method-name/1359/3
+
 **Protected page methods by the core:**
 
 https://getkirby.com/docs/cheatsheet#page
@@ -103,11 +105,11 @@ https://github.com/jenstornell/kirby-secrets/wiki/Use-already-taken-panel-field-
 
 ### Plugin name
 
-To make sure you have an unique plugin name, you can search the [Kirby Plugins repository](https://github.com/jenstornell/kirby-plugins/issues). Be creative!
+To make sure you have an unique plugin name, you can search the [Kirby Plugins repository](https://github.com/jenstornell/kirby-plugins/issues).
 
 ### Namespaces
 
-To not have a collision with other classes or methods you need to prefix or use a namespace. I think namespaces are the way to go.
+To not have a collision with other classes or methods you need to prefix or use a namespace. I think namespaces is the way to go.
 
 **Example**
 
@@ -115,9 +117,10 @@ To not have a collision with other classes or methods you need to prefix or use 
 <?php
 namespace JensTornell\Bricks;
 use c;
+
 class ProjectPage extends \Page {
   public function cover() {
-    return $this->image('cover');
+    return $this->image(c::get('plugin.test.cover'));
   }
 }
 
@@ -128,9 +131,21 @@ $kirby->set('page::model', 'project', 'JensTornell\Bricks\\ProjectPage');
 
 https://forum.getkirby.com/t/model-class-is-defined-or-can-be-autoloaded/6255/4
 
-### Field names
+### Fields
 
-To make sure you have an unique field name, you can search the [Kirby Plugins repository](https://github.com/jenstornell/kirby-plugins/labels/Field). Be creative!
+**Naming**
+
+To make sure you have an unique field name, you can search the field in the [Kirby Plugins repository](https://github.com/jenstornell/kirby-plugins/labels/Field).
+
+**Make sure to get the field**
+
+When using fields in plugins, to be extra careful, you can make sure you get the field value:
+
+```php
+echo $page->content()->get('url');
+```
+
+If you use `echo $page->url()` instead of the above, you will **not** get the field value. Instead you will get the built in page url.
 
 ## Github
 

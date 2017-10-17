@@ -10,7 +10,7 @@
 
 ## Kirby Documentation
 
-- [Collection](Collection.md)
+- [Collection](Collection)
 - Cache
 - Custom folder
 - Custom hooks

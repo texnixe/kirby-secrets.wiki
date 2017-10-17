@@ -1,5 +1,5 @@
 # Collection
 
-- [Collection rotator](Collection-rotator.md)
-- [Is collection](Is-collection.md)
-- [Global collection filter](Global-collection-filter.md)
+- [Collection rotator](Collection-rotator)
+- [Is collection](Is-collection)
+- [Global collection filter](Global-collection-filter)

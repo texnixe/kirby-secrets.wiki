@@ -38,7 +38,7 @@
 
 This is a wiki. Anyone can add a new secret.
 
-**[Add a secret](https://github.com/jenstornell/kirby-secrets/wiki/_new)**
+**[Add a secret](https://github.com/jenstornell/kirby-secrets/issues/new)**
 
 ## Disclaimer
 

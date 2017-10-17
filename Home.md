@@ -1,4 +1,4 @@
-Unofficial documentation for Kirby CMS.
+Unofficial documentation for Kirby CMS
 
 ## About Kirby Secrets
 

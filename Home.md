@@ -2,6 +2,8 @@
 
 *Unofficial documentation for Kirby CMS.*
 
+[Changelog](Changelog)
+
 ## Kirby
 
 - [Collection](Collection)
@@ -26,7 +28,7 @@
 - [Blueprints](Panel2-blueprints)
 - [CSS](Panel2-css)
 - [Fields](Panel2-fields)
-- [Fingerprint](:Fingerprint)
+- [Fingerprint](Fingerprint)
 - [Login automatically](Panel-login-automatically)
 - [Panel message](Panel-messages)
 - [Panel routes](Panel-routes)

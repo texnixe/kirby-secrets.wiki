@@ -1,0 +1,3 @@
+- [Browser cache](Htaccess-browser-cache)
+- [Gzip compression](Htaccess-gzip-compression)
+- [Redirect to https non www](Htaccess-redirect-to-https-non-www)

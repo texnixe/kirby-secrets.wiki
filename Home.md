@@ -2,33 +2,35 @@
 
 *Unofficial documentation for Kirby CMS.*
 
-**Kirby Secret features**
-
-- Undocumented functions
-- Alternative ways to use the functions
-- Solutions which requires around 10-20 lines of code.
-
-## Kirby Documentation
+## Kirby
 
 - [Collection](Collection)
-- Cache
-- Custom folder
-- Custom hooks
-- Custom registry
-- Htaccess
-- Image
-- Page
-- Plugin
-- Routing
-- Snippet
-- Misc
+- [Config](Global-data)
+- [Cache](Cache)
+- [Custom folder setup](Custom-folder-setup)
+- [Custom hooks](Hooks)
+- [Custom extension registry](Extension-registry)
+- [Htaccess](Htaccess)
+- [Image](Image)
+- [Page](Page)
+- [Plugin](Plugin)
+- [Routing](Routing)
+- [Site methods](:Site-methods)
+- [Snippet](Snippet)
+- [`str::replace()` alternative](Str-replace)
+- [Videos](videos)
+- [Use Kirby from the outside](Use-kirby-from-the-outside)
 
-## Panel 2 documentation
+## Panel 2
 
-- Blueprints
-- CSS
-- Fields
-- Panel
+- [Blueprints](Panel2-blueprints)
+- [CSS](Panel2-css)
+- [Fields](Panel2-fields)
+- [Fingerprint](:Fingerprint)
+- [Login automatically](Panel-login-automatically)
+- [Panel message](Panel-messages)
+- [Panel routes](Panel-routes)
+- [Panel url](Panel-url)
 
 ## Add a secret
 

@@ -1,0 +1,3 @@
+- [SimpleImage](https://github.com/claviska/SimpleImage) (for thumbs)
+- [Spyc](https://github.com/mustangostang/spyc) (for yaml operations)
+- [SQLight](https://www.sqlite.org/)

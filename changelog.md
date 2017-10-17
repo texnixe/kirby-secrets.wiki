@@ -3,6 +3,7 @@
 **2017-10-17**
 
 - New structure to simplify the workflow with the wiki pages.
+- Added [Depencencies](Dependencies).
 
 **2017-03-22**
 

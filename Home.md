@@ -12,6 +12,7 @@
 - [Custom folder setup](Custom-folder-setup)
 - [Custom hooks](Hooks)
 - [Custom extension registry](Extension-registry)
+- [Dependencies](Dependencies)
 - [Htaccess](Htaccess)
 - [Image](Image)
 - [Page](Page)

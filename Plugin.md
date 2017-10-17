@@ -6,5 +6,5 @@
 ## Plugin creation
 
 - [Boiler readme - Preview](Boiler-readme)
-- [Boiler readme - Download](Boiler-readme)
+- [Boiler readme - Download](Boiler-readme.md)
 - [Plugin best practices](Plugin-best-practices)

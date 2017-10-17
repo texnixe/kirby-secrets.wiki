@@ -1,14 +1,34 @@
-Unofficial documentation for Kirby CMS
+# Kirby Secrets
 
-## About Kirby Secrets
+*Unofficial documentation for Kirby CMS.*
 
-Kirby CMS has a great documentation, but the inofficial hidden features are not in there. That's where Kirby Secrets steps in an fill in the gaps.
+**Kirby Secret features**
 
 - Undocumented functions
 - Alternative ways to use the functions
 - Solutions which requires around 10-20 lines of code.
 
-**The secrets are in the sidebar &rarr;**
+## Kirby Documentation
+
+- Collection
+- Cache
+- Custom folder
+- Custom hooks
+- Custom registry
+- Htaccess
+- Image
+- Page
+- Plugin
+- Routing
+- Snippet
+- Misc
+
+## Panel 2 documentation
+
+- Blueprints
+- CSS
+- Fields
+- Panel
 
 ## Add a secret
 

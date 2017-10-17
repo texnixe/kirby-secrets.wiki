@@ -2,4 +2,4 @@
 - [kirby()->routes()](Kirby-routes)
 - [Match all](Route-match-all)
 - [Route to error page](Route-error-page)
-- [Route with not condition](:Route-pattern-with-not)
+- [Route with not condition](Route-pattern-with-not)

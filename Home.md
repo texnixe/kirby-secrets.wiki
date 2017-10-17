@@ -15,7 +15,7 @@
 - [Page](Page)
 - [Plugin](Plugin)
 - [Routing](Routing)
-- [Site methods](:Site-methods)
+- [Site methods](Site-methods)
 - [Snippet](Snippet)
 - [`str::replace()` alternative](Str-replace)
 - [Videos](videos)

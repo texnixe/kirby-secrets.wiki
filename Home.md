@@ -32,8 +32,8 @@
 - [Fingerprint](Fingerprint)
 - [Login automatically](Panel-login-automatically)
 - [Panel message](Panel-messages)
-- [Panel routes](Panel-routes)
-- [Panel url](Panel-url)
+- [Panel routes](Panel2-routes)
+- [Panel url](Panel2-url)
 
 ## Add a secret
 

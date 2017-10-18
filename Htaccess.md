@@ -99,4 +99,4 @@ Many years ago `www` was more common. Nowdays many sites remove it because it's 
 - [css-tricks - Set expires](https://css-tricks.com/snippets/htaccess/set-expires/)
 - [Server configs apache](https://github.com/h5bp/server-configs-apache)
 - [Server configs apache - Compression](https://github.com/h5bp/server-configs-apache/blob/master/src/web_performance/compression.conf)
-- [Stackoverflow](http://stackoverflow.com/questions/39973281/)
+- [Stackoverflow - http to https, www to non www and respect urls](http://stackoverflow.com/questions/39973281/)

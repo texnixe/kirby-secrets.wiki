@@ -42,9 +42,10 @@ The key is `my_cache`. If you change it a new cache file will be saved.
 echo getCache('my_cache');
 ```
 
+- [Forum - Cache part of a page](https://forum.getkirby.com/t/cache-part-of-a-page/5199/1)
+
 ## Sources
 
-- [Forum - Cache part of a page](https://forum.getkirby.com/t/cache-part-of-a-page/5199/1)
 - [Developer guide - Caching](https://getkirby.com/docs/developer-guide/advanced/caching)
 - [Cheatcheet - Cache](https://getkirby.com/docs/cheatsheet/options/cache)
 - [Cheatcheet - Cache ignore](https://getkirby.com/docs/cheatsheet/options/cache-ignore)

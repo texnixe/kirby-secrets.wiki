@@ -76,10 +76,6 @@ kirby()->routes(array(
 ));
 ```
 
-- [#368 - Route with the pattern just `(:all)` does not match](https://github.com/getkirby/kirby/issues/368)
-- [Routes - Prevent nesting from hell](https://forum.getkirby.com/t/routes-prevent-nesting-from-hell/3304)
-- [Forum - Not condition in routes](https://forum.getkirby.com/t/not-condition-in-regex-in-routes/6335)
-
 ## Sources
 
 - [Developer guide - Routing](https://getkirby.com/docs/developer-guide/advanced/routing) `c::set`

@@ -1,5 +1,3 @@
-## Create your own custom folder setup
-
 A custom folder setup can be a perfect way to customize the urls for a plugin. Let's have a look at how it's done.
 
 **site.php** in root of your installation:
@@ -15,4 +13,6 @@ Get it in a snippet or template like this:
 echo kirby()->roots()->foldername();
 ```
 
-**Read more about custom folder setup:** https://getkirby.com/docs/developer-guide/configuration/folders
+## Sources
+
+- [Developer guide - Folders](https://getkirby.com/docs/developer-guide/configuration/folders)

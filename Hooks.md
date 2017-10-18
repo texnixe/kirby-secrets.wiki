@@ -1,4 +1,4 @@
-## Create your own custom hooks
+## Custom hooks
 
 Maybe a hook is missing or you need a custom one for your plugin. Let's have a look at how it's done.
 
@@ -14,7 +14,14 @@ kirby()->hook('my_hook', function($arg1, $arg2) {
 **Trigger** the hook when you want the action to happend:
 
 ```php
-kirby()->trigger('my_hook', array('Argument 1', array('item' => 'Argument2')));
+kirby()->trigger('my_hook',
+  [
+    'Argument 1',
+    ['item' => 'Argument2']
+  ]
+);
 ```
 
-**Read more about hooks:** https://getkirby.com/docs/developer-guide/plugins/registry
+## Sources
+
+- [Developer guide - Extension registry](https://getkirby.com/docs/developer-guide/plugins/registry)

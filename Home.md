@@ -21,7 +21,6 @@
 - [Site methods](Site-methods)
 - [Snippet](Snippet)
 - [`str::replace()` alternative](Str-replace)
-- [Videos](videos)
 - [Use Kirby from the outside](Use-kirby-from-the-outside)
 
 ## Panel 2
@@ -34,6 +33,10 @@
 - [Panel message](Panel-messages)
 - [Panel routes](Panel2-routes)
 - [Panel url](Panel2-url)
+
+## External resources
+
+- [Videos](videos)
 
 ## Add a secret
 

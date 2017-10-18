@@ -51,6 +51,8 @@ body.login .form fieldset.buttons-centered {
 
 - [Forum - Share your custom panel css](https://forum.getkirby.com/t/share-your-custom-panel-css/5298/8)
 
+## Style panel search box
+
 The panel search box can be hard to read. This is the way to style it white:
 
 **config.php**

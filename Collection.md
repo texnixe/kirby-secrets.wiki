@@ -42,3 +42,5 @@ foreach($page->realChildren() as $child) {
 
 - [Forum - Check if the object is a page or collection](https://forum.getkirby.com/t/check-if-the-object-is-a-page-or-collection/6464)
 - [Forum - Global filters run it before template loads](https://forum.getkirby.com/t/global-filters-run-it-before-template-loads/6976/4)
+- [Developer guide - Custom collection filters](https://getkirby.com/docs/developer-guide/objects/collections)
+- [Cookbook - Filtering](https://getkirby.com/docs/cookbook/filtering)

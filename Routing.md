@@ -31,7 +31,7 @@ return new Response(snippet('error-message', [], true), 'html', 404);
 ```
 
 - [Toolkit - Response object](https://getkirby.com/docs/toolkit/api#response)
-- [How to break a route](https://forum.getkirby.com/t/how-do-you-prefer-to-break-a-route/6518/1)
+- [Forum - How to break a route](https://forum.getkirby.com/t/how-do-you-prefer-to-break-a-route/6518/1)
 
 ### Visit examples
 

@@ -48,4 +48,4 @@ foreach($page->collectionRotator(4) as $child) {
 
 ## Sources
 
-- [Filter interval of pages](https://forum.getkirby.com/t/filter-interval-of-pages/5893)
+- [Forum - Filter interval of pages](https://forum.getkirby.com/t/filter-interval-of-pages/5893)
